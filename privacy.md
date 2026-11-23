@@ -6,7 +6,7 @@ permalink: /privacy/
 
 _Last updated: 9 November 2026_
 
-This policy describes how the Atlassian Marketplace app "Customer Profiles for Jira Service Management" (the "App") processes data. The App is provided by **Tsutsei Software**, a brand of the sole trader identified on the [Legal information](https://tsutsei-software.com/legal.html) page ("we"). Contact: **[support@tsutsei-support.atlassian.net](mailto:support@tsutsei-support.atlassian.net)**.
+This policy describes how the Atlassian Marketplace app "Customer Profiles for Jira Service Management" (the "App") processes data. The App is provided by **Tsutsei Software**, a brand of the sole trader identified on the [Legal information](https://tsutsei-software.com/legal) page ("we"). Contact: **[support@tsutsei-software.com](mailto:support@tsutsei-software.com)**.
 
 ## 1. What the App stores
 Only its **settings**, saved by Jira administrators: the names of the detail fields shown on requests and their order, highlighted field values (for example "Customer Segment = Enterprise"), account health thresholds and on/off switches. The App stores **no customer or organization data** and **no account IDs, names or e-mail addresses**.
@@ -32,7 +32,7 @@ The [Data Processing Addendum]({{ '/dpa/' | relative_url }}) (Art. 28 GDPR) appl
 We do not sell or share data. Sub-processor: Atlassian (hosting of the Forge platform).
 
 ## 8. Your rights
-Customers' personal data stays in Jira Service Management and is managed there. For requests concerning personal data, contact your Jira site admin or us at [support@tsutsei-support.atlassian.net](mailto:support@tsutsei-support.atlassian.net).
+Customers' personal data stays in Jira Service Management and is managed there. For requests concerning personal data, contact your Jira site admin or us at [support@tsutsei-software.com](mailto:support@tsutsei-software.com).
 
 ## 9. Changes
 We will publish changes to this policy on this page.
