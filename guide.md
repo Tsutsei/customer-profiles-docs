@@ -49,7 +49,7 @@ Organizations or customers you can't see are skipped and listed in a message.
 1. Export the organizations or customers with the fields you want to change.
 2. Edit the values in Excel (or any spreadsheet). Keep the **Organization ID** column (or the organization name, if names are unique) and, for customer fields, the **E-mail** column. Columns are named like the export: *Organization: Industry*, *Customer: Phone*. Other columns are ignored.
 3. On the **Import** tab choose the file and **Check the file**. The preview lists every change (now → new, and the rows of the file) and the problems per row – an organization that doesn't exist, a value that isn't an option of a select field, a customer who isn't in the organization, or different values for the same field in repeated rows.
-4. **Apply** writes the changes with your permissions; each change gets ✓ or ✗. **Undo this import** puts the previous values back (until you leave the page), and **Download the change log** saves a CSV of what changed.
+4. **Apply** writes the changes with your permissions; each change gets ✓ or ✗. **Undo this import** puts the previous values back (until you leave the page) – also for the changes written before an interrupted import; running the import again skips values that are already set, and **Download the change log** saves a CSV of what changed.
 
 Empty cells leave the value as it is. Tick *Empty cells clear the value* to clear fields with empty cells. Multi-select values are separated by commas, as in the export.
 

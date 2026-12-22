@@ -17,7 +17,7 @@ No. Everything is read in your browser from your Jira site; exports and imports 
 The values of customer and organization detail fields that differ from the file, after you confirm the preview – these can be undone. If you tick the options, it also creates organizations named in the file and adds customers (by e-mail) to their organization, creating customer accounts for new e-mails, and can add them to a service project. It never deletes anything.
 
 **Which file formats can I import?**
-The Excel (.xlsx) and CSV files of the Export tab, also after editing them in Excel, Google Sheets, LibreOffice or Numbers. CSV can use commas or semicolons. Files up to 10 MB.
+The Excel (.xlsx) and CSV files of the Export tab, also after editing them in Excel, Google Sheets, LibreOffice or Numbers. CSV can use commas or semicolons, in UTF-8 or the Western and Central European encodings Excel saves. Files up to 10 MB.
 
 **How is account health calculated?**
 From the requests of the organization or customer: open ones, those created or resolved in the last 60–90 days, their SLA cycles and satisfaction ratings. See the [user guide]({{ '/guide/#account-health' | relative_url }}). Administrators can change the thresholds.
