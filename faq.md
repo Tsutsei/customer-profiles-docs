@@ -30,3 +30,6 @@ Yes – it reads the *Organizations* field of service spaces and the *Organizati
 
 **Are customers without an organization exported?**
 Yes, when you export the customers of a service project: they get a row without an organization.
+
+**What happens when the licence ends?**
+Profiles, the request panel, account health and exports keep working. Importing changes and the panel settings are off until the licence is renewed.
